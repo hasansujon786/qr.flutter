@@ -2,7 +2,6 @@
 .atom/
 .dart_tool/
 .idea
-.vscode/
 .packages
 .pub/
 build/
@@ -12,3 +11,5 @@ packages
 .dart_tool
 pubspec.lock
 .temp
+config.bat
+node_modules
