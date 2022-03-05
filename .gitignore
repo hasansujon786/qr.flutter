@@ -2,7 +2,6 @@
 .atom/
 .dart_tool/
 .idea
-.vscode/
 .packages
 .pub/
 build/
@@ -14,3 +13,5 @@ pubspec.lock
 .temp
 /doc
 .flutter-plugins-dependencies
+config.bat
+node_modules
